@@ -44,7 +44,7 @@ export default function AboutUs() {
           </Heading>
 
           <p className="font-montserrat text-justify text-base font-medium text-white sm:text-lg lg:text-xl xl:text-3xl">
-            A Code Tech Jr é a empresa júnior de Computação composta por estudantes da UNESP Bauru. Nosso objetivo é oferecer soluções tecnológicas de qualidade por meio do desenvolvimento de sites profissionais, protótipos, modelos e sistemas personalizados, sempre alinhados às necessidades de cada cliente, além de oferecer uma consultoria singular.
+            A Code Tech Jr. é a empresa júnior de Computação da UNESP Bauru, formada por estudantes que aplicam conhecimento acadêmico em projetos reais. Desenvolvemos sites, sistemas e soluções digitais personalizadas para pequenas e médias empresas, unindo tecnologia, inovação e qualidade. Nosso objetivo é gerar impacto positivo por meio da transformação digital, enquanto capacitamos alunos com experiência prática no mercado de tecnologia.
           </p>
         </div>
       </MotionContent>

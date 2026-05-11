@@ -50,7 +50,6 @@ export default function DirectorsCarousel() {
             style={{ transformStyle: 'preserve-3d' }}
             className="relative h-full w-full"
           >
-            {/* Front */}
             <div
               className="relative aspect-square w-[85vw] max-w-125 overflow-hidden rounded-[2.5rem] border border-white/10 shadow-2xl ring-1 ring-white/20"
               style={{ backfaceVisibility: 'hidden' }}
@@ -75,7 +74,6 @@ export default function DirectorsCarousel() {
               </div>
             </div>
 
-            {/* Back */}
             <div
               className="absolute inset-0 flex items-center justify-center rounded-[2.5rem] border border-white/10 bg-slate-900"
               style={{ transform: 'rotateY(180deg)', backfaceVisibility: 'hidden' }}

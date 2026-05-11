@@ -3,7 +3,7 @@ export const DATA_OUR_SERVICES = [
     id: 1,
     img: '/consultoria.svg',
     title: 'Consultoria',
-    text: 'Organizamos e estruturamos ideias em modelos claros, fornecendo a base necessária para o desenvolvimento de soluções eficazes',
+    text: 'Oferecemos consultoria em tecnologia para auxiliar empresas na identificação de oportunidades de melhoria, digitalização de processos e escolha de soluções tecnológicas alinhadas às necessidades do negócio.',
   },
   {
     id: 2,
@@ -21,6 +21,6 @@ export const DATA_OUR_SERVICES = [
     id: 4,
     img: '/prototipacao.svg',
     title: 'Prototipagem e Modelagem',
-    text: 'Organizamos e estruturamos ideias em modelos claros, fornecendo a base necessária para o desenvolvimento de soluções eficazes.',
+    text: 'Desenvolvemos protótipos e modelagens de sistemas e interfaces para transformar ideias em soluções estruturadas, permitindo visualizar funcionalidades, organização e experiência do usuário antes do desenvolvimento final.',
   },
 ] as const
